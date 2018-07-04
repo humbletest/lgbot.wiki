@@ -49,3 +49,9 @@ Determine the absoulte path of the python executable in your Miniconda installat
 On Windows this may look like this ( note the quotation marks for path containing space ):
 
 `pipenv --python "C:\Users\Joe Doe\Miniconda\python.exe"`
+
+## Install project dependencies
+
+To install project dependencies from `Pipfile.lock`, type:
+
+`pipenv install`
