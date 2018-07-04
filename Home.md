@@ -106,9 +106,9 @@ then the json blob should look like:
 
 Note that we added a line that will point to your service account key ( `"serviceAccount": "firebase/fbsacckey.json"` ).
 
-Save the above blob in the firebase folder as `fbcreds.json`.
+Save the above blob in the `firebase` folder as `fbcreds.json`.
 
-Create a service account on Firebase, download its key and save it in the firebase folder as `fbsacckey.json`.
+Create a service account on Firebase, download its key and save it in the `firebase` folder as `fbsacckey.json`.
 
 To make the code point to your Firebase db, type:
 
