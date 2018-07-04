@@ -133,3 +133,7 @@ To push your project to Heroku, type:
 When your app has been built, you can open it by typing:
 
 `heroku open`
+
+## Configure app
+
+Edit your configuration in the `Config` tab. Change the profile name and api token to those of your valid lichess bot account. After editing the config, press the `Serialize` button to store it ( locally and if Firebase installed, in the cloud ).
