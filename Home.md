@@ -82,7 +82,7 @@ Upgrade the stack ( necessary for default Stockfish Linux executable ):
 
 To modify the code to point to your app, type:
 
-`pipenv run python doctory.py myherokubot`
+`pipenv run python doctor.py myherokubot`
 
 ## Installing Firebase
 
