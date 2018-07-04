@@ -66,7 +66,7 @@ Log in to your Heroku account:
 
 `heroku login`
 
-Note that on Windows it may be necessary to first open a Git Bash console ( that comes with Heroku CLI ), and open a cmd window from Git Bash by typing:
+Note that on Windows it may be necessary to first open a Git Bash console ( that comes with Heroku CLI ), and then open a cmd window from Git Bash by typing:
 
 `start cmd`
 
