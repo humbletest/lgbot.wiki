@@ -115,3 +115,13 @@ To initialize your Firebase db, connect to the internet, and type:
 `pipenv run python setremote.py myherokubotconfig`
 
 Note that we concatenated "config" to "myherokubot".
+
+## Push to Heroku
+
+To push your project to Heroku, type:
+
+`git push heroku master`
+
+When your app has been built, you can open it by typing:
+
+`heroku open`
