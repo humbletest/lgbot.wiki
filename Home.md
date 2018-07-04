@@ -62,6 +62,16 @@ To install project dependencies from `Pipfile.lock`, type:
 
 ## Create Heroku app
 
+Log in to your Heroku account:
+
+`heroku login`
+
+Note that on Windows it may be necessary to first open a Git Bash console ( that comes with Heroku CLI ), and open a cmd window from Git Bash by typing:
+
+`start cmd`
+
+In the latter case, cd this cmd window to the project folder and continue operations in this window.
+
 Create a heroku application. The example uses `myherokubot` for app name, but you have choose a unique name that is actually free on Heroku:
 
 `heroku create myherokubot`
