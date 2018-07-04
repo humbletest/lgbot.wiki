@@ -66,6 +66,10 @@ Upgrade the stack ( necessary for default Stockfish Linux executable ):
 
 `heroku stack:set heroku-18 -a myherokubot`
 
+To modify the code to point to your app, type:
+
+`pipenv run python doctory.py myherokubot`
+
 ## Installing Firebase
 
 Create a Firebase account and create a project for your bot storage. On your project overview page, open the "Add Firebase to your web app" link. A Javascript code snippet will be shown with your credentials. Convert this to a valid json blob. If the credentials are:
@@ -101,3 +105,13 @@ then the json blob should look like:
 ```
 
 Note that we added a line that will point to your service account key ( `"serviceAccount": "firebase/fbsacckey.json"` ).
+
+Save the above blob in the firebase folder as `fbcreds.json`.
+
+Create a service account on Firebase, download its key and save it in the firebase folder as `fbsacckey.json`.
+
+To make the code point to your Firebase db, type:
+
+`pipenv run python setremote.py myherokubotconfig`
+
+Note that we concatenated "config" to "myherokubot".
