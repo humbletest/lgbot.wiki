@@ -55,3 +55,48 @@ On Windows this may look like this ( note the quotation marks for path containin
 To install project dependencies from `Pipfile.lock`, type:
 
 `pipenv install`
+
+## Create Heroku app
+
+Create a heroku application. The example uses `myherokubot` for app name, but you have choose a unique name that is actually free on Heroku:
+
+`heroku create myherokubot`
+
+Upgrade the stack ( necessary for default Stockfish Linux executable ):
+
+`heroku stack:set heroku-18 -a myherokubot`
+
+## Installing Firebase
+
+Create a Firebase account and create a project for your bot storage. On your project overview page, open the "Add Firebase to your web app" link. A Javascript code snippet will be shown with your credentials. Convert this to a valid json blob. If the credentials are:
+
+```Javascript
+<script src="https://www.gstatic.com/firebasejs/5.2.0/firebase.js"></script>
+<script>
+  // Initialize Firebase
+  var config = {
+    apiKey: "...,
+    authDomain: "...",
+    databaseURL: "...",
+    projectId: "...",
+    storageBucket: "...,
+    messagingSenderId: "..."
+  };
+  firebase.initializeApp(config);
+</script>
+```
+
+then the json blob should look like:
+
+```Javascript
+{
+    "apiKey": "...,
+    "authDomain": "...",
+    "databaseURL": "...",
+    "projectId": "...",
+    "storageBucket": "...,
+    "messagingSenderId": "...",
+
+}
+```
+
