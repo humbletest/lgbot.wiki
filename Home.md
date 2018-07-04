@@ -18,6 +18,6 @@ https://conda.io/miniconda.html
 
 https://devcenter.heroku.com/articles/heroku-cli
 
-## Recommended: Firebase
+## Firebase ( recommended )
 
 https://firebase.google.com/
