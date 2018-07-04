@@ -70,7 +70,7 @@ Upgrade the stack ( necessary for default Stockfish Linux executable ):
 
 Create a Firebase account and create a project for your bot storage. On your project overview page, open the "Add Firebase to your web app" link. A Javascript code snippet will be shown with your credentials. Convert this to a valid json blob. If the credentials are:
 
-```HTML
+```
 <script src="https://www.gstatic.com/firebasejs/5.2.0/firebase.js"></script>
 <script>
   // Initialize Firebase
@@ -88,7 +88,7 @@ Create a Firebase account and create a project for your bot storage. On your pro
 
 then the json blob should look like:
 
-```json
+```
 {
     "apiKey": "...,
     "authDomain": "...",
@@ -96,7 +96,8 @@ then the json blob should look like:
     "projectId": "...",
     "storageBucket": "...,
     "messagingSenderId": "...",
-
+    "serviceAccount": "firebase/fbsacckey.json"
 }
 ```
 
+Note that we added a line that will point to your service account key ( `"serviceAccount": "firebase/fbsacckey.json"` ).
