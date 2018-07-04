@@ -74,7 +74,7 @@ To modify the code to point to your app, type:
 
 A Firebase account is not strictly necessary to run the bot. However in this case it will work from locally stored config and you have to push config changes to Heroku to be permanent ( otherwise they will be lost when the app is rebooted ). With a Firebase account, your config will be stored in the cloud and will be permanent without having to use git push.
 
-Create a Firebase account and create a project for your bot storage. On your project overview page, open the "Add Firebase to your web app" link. A Javascript code snippet will be shown with your credentials. Convert this to a valid json blob. If the credentials are:
+Create a Firebase account and create a project for your bot storage. On your project overview page, open the "Add Firebase to your web app" link. A Javascript code snippet will be shown with your credentials. Convert this to a valid `json` blob. If the credentials are:
 
 ```
 <script src="https://www.gstatic.com/firebasejs/5.2.0/firebase.js"></script>
@@ -92,7 +92,7 @@ Create a Firebase account and create a project for your bot storage. On your pro
 </script>
 ```
 
-then the json blob should look like:
+then the `json` blob should look like:
 
 ```
 {
