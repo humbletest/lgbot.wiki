@@ -122,6 +122,8 @@ To push your project to Heroku, type:
 
 `git push heroku master`
 
+## Open app
+
 When your app has been built, you can open it by typing:
 
 `heroku open`
