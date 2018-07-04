@@ -110,7 +110,7 @@ Save the above blob in the `firebase` folder as `fbcreds.json`.
 
 Create a service account on Firebase, download its key and save it in the `firebase` folder as `fbsacckey.json`.
 
-To make the code point to your Firebase db, type:
+To initialize your Firebase db, connect to the internet, and type:
 
 `pipenv run python setremote.py myherokubotconfig`
 
