@@ -12,6 +12,10 @@ The application is opitimized to run on the Heroku cloud.
 
 # Prerequisites
 
+## Heroku account
+
+https://www.heroku.com/
+
 ## Heroku CLI
 
 https://devcenter.heroku.com/articles/heroku-cli
