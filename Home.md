@@ -95,11 +95,11 @@ Create a Firebase account and create a project for your bot storage. On your pro
 <script>
   // Initialize Firebase
   var config = {
-    apiKey: "...,
+    apiKey: "...",
     authDomain: "...",
     databaseURL: "...",
     projectId: "...",
-    storageBucket: "...,
+    storageBucket: "...",
     messagingSenderId: "..."
   };
   firebase.initializeApp(config);
@@ -110,11 +110,11 @@ then the `json` blob should look like:
 
 ```
 {
-    "apiKey": "...,
+    "apiKey": "...",
     "authDomain": "...",
     "databaseURL": "...",
     "projectId": "...",
-    "storageBucket": "...,
+    "storageBucket": "...",
     "messagingSenderId": "...",
     "serviceAccount": "firebase/fbsacckey.json"
 }
@@ -136,6 +136,8 @@ Note that we concatenated "config" to "myherokubot".
 
 To push your project to Heroku, type:
 
+`git add .`
+`git commit -m "My install commit`
 `git push heroku master`
 
 ## Open app
