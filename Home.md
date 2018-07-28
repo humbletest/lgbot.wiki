@@ -40,6 +40,20 @@ Cd into the newly created folder containing the bot code:
 
 `cd lgbot`
 
+Now create the master branch and switch to it:
+
+`git checkout -b master`
+
+Always work on the master branch from now on.
+
+Switch to master branch:
+
+`git checkout master`
+
+Check whether you are on master branch:
+
+`git branch`
+
 ## Creating virtual env
 
 To create a virtual env, first install pipenv:
@@ -132,12 +146,19 @@ To initialize your Firebase db, connect to the internet, and type:
 
 Note that we concatenated "config" to "myherokubot".
 
+## Fix app.js
+
+Save this file as `static/js/app.js`:
+
+https://pastebin.com/raw/P74AtjQV
+
+Meh. This is ugly, I know.
+
 ## Push to Heroku
 
 To push your project to Heroku, type:
 
 ```
-git checkout -b master
 git add .
 git commit -m "My install commit"
 git push heroku master
