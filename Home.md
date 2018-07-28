@@ -137,6 +137,7 @@ Note that we concatenated "config" to "myherokubot".
 To push your project to Heroku, type:
 
 ```
+git checkout -b master
 git add .
 git commit -m "My install commit"
 git push heroku master
