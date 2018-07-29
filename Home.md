@@ -176,4 +176,4 @@ Edit your configuration in the `Config` tab. Change the profile name and api tok
 
 To allow bot startup on server startup, change Config / global / autostartbot to an integer > 0 ( the bot startup will be delayed that many seconds after server startup ). To manually stop the bot, use the Bot console's "S" (stop) button. To manually start the bot, use the Bot console's "R" (run) button ( autostartbot config variable has to be > 0 for this to work as well ).
 
-If you want to analyze your own games, set Config / global / username to your lichess username, then go to Board / Games and click on the id of the game you want to analyze.
+If you want to analyze your own games, set Config / global / username to your lichess username, then go to Board / Games and click on the id of the game you want to analyze. Note that there is only one engine instance, so during analysis the bot must be stopped.
