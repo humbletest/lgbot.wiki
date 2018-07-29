@@ -62,7 +62,7 @@ To create a virtual env, first install pipenv:
 
 Determine the absolute path of the python executable in your Miniconda installation, then create a virtual env for this project:
 
-`pipenv --python /absoulete/path/to/Miniconda/python-executable`
+`pipenv --python /absolute/path/to/Miniconda/python-executable`
 
 On Windows this may look like this ( note the quotation marks for path containing space ):
 
