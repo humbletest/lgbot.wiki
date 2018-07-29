@@ -174,4 +174,4 @@ When your app has been built, you can open it by typing:
 
 Edit your configuration in the `Config` tab. Change the profile name and api token to those of your valid lichess bot account. After editing the config, press the `Serialize` button to store it ( locally and if Firebase installed, in the cloud ).
 
-To allow bot startup on server startup, change Config / global / autostartbot to an integer > 0 ( the bot startup will be delayed that many seconds after server startup ). To manually stop the bot, use the Bot console's "S" (stop) button. To manually start the bot, use Bot console's "R" (run) button ( autostartbot config variable has to be > 0 for this to work as well ).
+To allow bot startup on server startup, change Config / global / autostartbot to an integer > 0 ( the bot startup will be delayed that many seconds after server startup ). To manually stop the bot, use the Bot console's "S" (stop) button. To manually start the bot, use the Bot console's "R" (run) button ( autostartbot config variable has to be > 0 for this to work as well ).
