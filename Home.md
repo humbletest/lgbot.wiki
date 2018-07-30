@@ -136,7 +136,7 @@ then the `json` blob should look like:
 
 Note that we added a line that will point to your service account key ( `"serviceAccount": "firebase/fbsacckey.json"` ).
 
-Save the above blob in the `firebase` folder as `fbcreds.json`. The `firebase` folder is already created when you clone the repository and originally contains `test.py`.
+Save the above blob in the `firebase` folder as `fbcreds.json`. The `firebase` folder is already created when you clone the repository and originally only contains `fbtest.py` ( when all your credentials are in place, you can use `pipenv run python firebase/fbtest.py` to test whether your credentials are correct ).
 
 Create a service account on Firebase, download its key and save it in the `firebase` folder as `fbsacckey.json`.
 
