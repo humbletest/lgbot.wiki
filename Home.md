@@ -86,7 +86,7 @@ Note that on Windows it may be necessary to first open a Git Bash console ( that
 
 In the latter case, cd this cmd window to the project folder and continue operations in this window. However no matter what window you use for Heroku and git commands, **always use the Miniconda console for `pipenv` commands** !
 
-Create a Heroku application. The example uses `myherokubot` for app name, but you have choose a unique name that is actually free on Heroku:
+Create a Heroku application. The example uses `myherokubot` for the application name, but you have to choose a unique name that is actually free on Heroku:
 
 `heroku create myherokubot`
 
